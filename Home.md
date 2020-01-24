@@ -1,4 +1,4 @@
-Welcome to the tec-PID-BALL wiki!
+Welcome to the tec-PID wiki!
 
 ## Title
 
